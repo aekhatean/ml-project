@@ -1,0 +1,6 @@
+Model,Threshold,CV F1,Accuracy,Precision,Recall,F1,AUC
+Baseline,0.5,0.0,0.887,0.0,0.0,0.0,0.5
+LR default,0.5,0.343,0.899,0.665,0.214,0.324,0.802
+LR balanced,0.5,0.452,0.833,0.364,0.641,0.464,0.802
+LR balanced C=0.01,0.5,0.438,0.823,0.346,0.641,0.449,0.801
+LR tuned threshold,0.22,0.482,0.878,0.466,0.546,0.503,0.802
